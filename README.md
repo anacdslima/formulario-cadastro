@@ -20,6 +20,4 @@
 - ✅ **Mensagem de sucesso**: exibida quando todos os dados estão corretos
 
 ## ▶️ Como executar o projeto
-1. Clone este repositório:
-```bash
-git clone https://github.com/[anacdslima]/[formulario-cadastro].git
+https://github.com/anacdslima/formulario-cadastro/tree/main
